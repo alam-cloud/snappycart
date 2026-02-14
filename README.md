@@ -172,13 +172,13 @@ npm run build
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+- **Want to contribute to the SnappyCart *library* (cart engine, hooks, drawer)?**  
+  See **[CONTRIBUTING.md](CONTRIBUTING.md)** for how to contribute to [idncod/snappycart](https://github.com/idncod/snappycart) (good first issues, fork, PR to the library repo).
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+- **Want to improve *this demo app*?**  
+  1. Fork this repository  
+  2. Create your feature branch (`git checkout -b feature/AmazingFeature`)  
+  3. Commit and push, then open a Pull Request to this repo.
 
 ## 📄 License
 

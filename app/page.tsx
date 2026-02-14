@@ -77,6 +77,11 @@ export default function Home() {
             <div className="text-center text-slate-600 border-t border-slate-200 pt-8">
               <p className="text-sm font-medium">© 2025 SnappyCart. All rights reserved.</p>
               <p className="text-xs text-slate-500 mt-2">Built with Next.js & TypeScript</p>
+              <p className="text-xs text-slate-500 mt-2">
+                <a href="https://github.com/idncod/snappycart" target="_blank" rel="noopener noreferrer" className="text-slate-600 hover:text-slate-900 underline">SnappyCart library</a>
+                {' · '}
+                <a href="https://github.com/idncod/snappycart/blob/master/README.md#contributing" target="_blank" rel="noopener noreferrer" className="text-slate-600 hover:text-slate-900 underline">Contribute</a>
+              </p>
             </div>
           </div>
         </footer>
