@@ -81,6 +81,16 @@ export function CartButton() {
 }
 ```
 
+## Styles
+
+To use the included cart drawer styles (e.g. in Next.js, Vite, or Create React App), import the CSS once in your app entry (e.g. `app/layout.tsx` or `main.tsx`):
+
+```ts
+import "snappycart/styles.css";
+```
+
+This uses the package subpath export and works with Next.js (Turbopack and Webpack), Vite, and other bundlers.
+
 ## Documentation
 Docs live here:
 
